@@ -1,5 +1,7 @@
+modificacion 1 en git_1
 modificacion 1 en git_2
-2
+modificacion 2 en git_1
+modificacion 2 en git_2
 3
 4
 5
